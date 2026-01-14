@@ -1,0 +1,10 @@
+asgiref==3.11.0
+channels==4.3.2
+channels_redis==4.3.0
+Django==6.0
+django-cors-headers==4.9.0
+djangorestframework==3.16.1
+msgpack==1.1.2
+redis==7.1.0
+sqlparse==0.5.4
+tzdata==2025.3
